@@ -1,0 +1,11 @@
+# Node
+node_modules/
+package-lock.json
+
+# Playwright
+playwright-report/
+test-results/
+trace/
+screenshots/
+videos/
+artifacts/
